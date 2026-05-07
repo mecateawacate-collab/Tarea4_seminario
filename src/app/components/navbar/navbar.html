@@ -1,0 +1,139 @@
+<nav class="w-full bg-black text-white px-4 md:px-6 py-3">
+
+  <div class="flex items-center justify-between">
+
+    <div class="flex items-center gap-2 md:gap-4 text-sm">
+      <a href="https://googlemaps.com">
+      <button class="hover:scale-110 transition">
+        <i class="fa-solid fa-location-dot text-[rgb(124,75,216)]"></i>
+      </button>
+      </a>
+
+      <span class="hidden sm:block text-zinc-300">
+        Ship to
+      </span>
+
+      <span class="font-bold">
+        KSA
+      </span>
+
+      <i class="fa-solid fa-angle-down text-[rgb(124,75,216)]"></i>
+
+    </div>
+
+    <div class="hidden md:flex items-center gap-5 text-sm">
+
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-truck text-[rgb(124,75,216)]"></i>
+        <span>Trusted Shipping</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-rotate-left text-[rgb(124,75,216)]"></i>
+        <span>Easy RETURNS</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-shield text-[rgb(124,75,216)]"></i>
+        <span>Secure Shopping</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<nav class="w-full px-4 md:px-6 py-4 border-b border-zinc-200 bg-white sticky top-0 z-50 shadow-sm">
+
+  <div class="flex items-center justify-between gap-4">
+
+    <div class="flex items-center">
+
+      <img
+        src="logo.png"
+        class="w-20 md:w-28 object-contain" alt="logo">
+
+    </div>
+
+    <div class="hidden md:flex flex-1 justify-center px-8">
+
+      <div class="w-full max-w-xl relative">
+
+        <input
+          type="text"
+          placeholder="Buscar..."
+          [(ngModel)]="busqueda"
+          (input)="buscarProductos()"
+          class="w-full rounded-xl border border-zinc-200 shadow-sm px-4 py-3 pr-12 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 placeholder-zinc-400 transition"/>
+
+        <i class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 -translate-y-1/2 text-zinc-400"></i>
+
+      </div>
+
+    </div>
+    <div class="hidden md:flex items-center gap-5">
+
+      <button class="hover:scale-110 transition">
+        <i class="fa-solid fa-cart-shopping text-xl text-[#4e4a5c]"></i>
+      </button>
+
+      <button class="hover:scale-110 transition">
+        <i class="fa-solid fa-heart text-xl text-[#4e4a5c]"></i>
+      </button>
+
+      <div class="flex items-center gap-1 cursor-pointer hover:text-zinc-500 transition">
+
+        <button>
+          English
+        </button>
+
+        <i class="fa-solid fa-angle-down text-[#4e4a5c]"></i>
+
+      </div>
+
+      <button
+        class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-xl transition shadow-sm">
+
+        (YE) ¡Bienvenido!
+      </button>
+
+    </div>
+
+    <div class="flex md:hidden items-center gap-4">
+
+      <button>
+        <i class="fa-solid fa-user text-2xl text-[#4e4a5c]"></i>
+      </button>
+
+    </div>
+
+  </div>
+  <div class="mt-4 md:hidden">
+
+    <div class="flex items-center gap-3">
+
+      <div class="relative flex-1">
+
+        <input
+          type="text"
+          placeholder="Buscar..."
+          [(ngModel)]="busqueda"
+          (input)="buscarProductos()"
+          class="w-full rounded-xl border border-zinc-200 shadow-sm px-4 py-3 pr-12 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 placeholder-zinc-400 transition"
+        />
+
+        <i class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 -translate-y-1/2 text-zinc-400"></i>
+
+      </div>
+
+      <button class="hover:scale-110 transition">
+        <i class="fa-solid fa-cart-shopping text-xl text-[#4e4a5c]"></i>
+      </button>
+
+      <button class="hover:scale-110 transition">
+        <i class="fa-solid fa-heart text-xl text-[#4e4a5c]"></i>
+      </button>
+    </div>
+  </div>
+</nav>

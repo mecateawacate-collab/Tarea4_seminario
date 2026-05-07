@@ -1,0 +1,152 @@
+<div class="flex items-center justify-between mb-6">
+
+  <div>
+
+    <p class="text-sm text-zinc-500">
+      Home / Clothes
+    </p>
+
+    <h1 class="text-3xl font-bold mt-1">
+      {{ productosFiltrados.length }} results for clothes
+    </h1>
+
+  </div>
+
+  <button
+    class="bg-white border border-zinc-200 px-4 py-2 rounded-xl shadow-sm"
+  >
+    Sort by: Popular
+  </button>
+
+</div>
+
+<!-- Distribucion -->
+<div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6">
+
+  @for(producto of productosFiltrados; track producto.id){
+
+    <div
+      class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group"
+    >
+
+      <div class="overflow-hidden">
+
+        <img
+          [src]="producto.imagen"
+          [alt]="producto.nombre"
+          class="w-full h-72 object-cover group-hover:scale-105 transition duration-300"
+        />
+
+      </div>
+
+      <div class="p-4">
+
+        <p class="text-sm text-zinc-400">
+          {{ producto.marca }}
+        </p>
+
+        <h2 class="font-semibold text-lg">
+          {{ producto.nombre }}
+        </h2>
+
+        <div class="flex items-center justify-between mt-3">
+
+          <span class="text-cyan-600 font-bold">
+            SAR {{ producto.precio }}
+          </span>
+
+          <button class="hover:text-red-500 transition">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+  }
+</div>
+
+<div class="bg-white rounded-2xl p-5 shadow-sm border border-zinc-200 sticky top-28">
+
+  <!-- TITULO -->
+  <div class="flex items-center justify-between mb-6">
+
+    <h2 class="text-lg font-semibold">
+      Filter
+    </h2>
+
+    <button class="text-sm text-cyan-500 hover:underline">
+      Advanced
+    </button>
+
+  </div>
+
+  <!-- SEARCH BRAND -->
+  <div class="mb-6">
+
+    <h3 class="font-medium mb-3">
+      Brand
+    </h3>
+
+    <input
+      type="text"
+      placeholder="Search brand..."
+      class="w-full border border-zinc-200 rounded-xl px-4 py-2 outline-none focus:ring-2 focus:ring-cyan-200"
+    />
+  </div>
+
+  <!-- MARCAS -->
+  <div class="space-y-3 mb-8">
+    <label class="flex items-center gap-3 cursor-pointer">
+      <input type="checkbox">
+      <span>Nike</span>
+    </label>
+
+    <label class="flex items-center gap-3 cursor-pointer">
+      <input type="checkbox">
+      <span>Adidas</span>
+    </label>
+
+    <label class="flex items-center gap-3 cursor-pointer">
+      <input type="checkbox">
+      <span>Puma</span>
+    </label>
+
+    <label class="flex items-center gap-3 cursor-pointer">
+      <input type="checkbox">
+      <span>Uniqlo</span>
+    </label>
+  </div>
+
+  <!-- PRECIO -->
+  <div class="mb-8">
+
+    <h3 class="font-medium mb-3">
+      Price
+    </h3>
+    <input type="range" class="w-full" >
+  </div>
+
+  <!-- TALLAS -->
+  <div class="mb-8">
+    <h3 class="font-medium mb-3">
+      Size
+    </h3>
+    <div class="flex flex-wrap gap-2">
+      <button class="border px-3 py-2 rounded-lg hover:bg-black hover:text-white transition">
+        XS
+      </button>
+      <button class="border px-3 py-2 rounded-lg hover:bg-black hover:text-white transition">
+        S
+      </button>
+      <button class="border px-3 py-2 rounded-lg hover:bg-black hover:text-white transition">
+        M
+      </button>
+      <button class="border px-3 py-2 rounded-lg hover:bg-black hover:text-white transition">
+        L
+      </button>
+
+    </div>
+  </div>
+</div>
